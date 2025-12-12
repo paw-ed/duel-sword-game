@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 5d6217c929e62944a8bc4c800feff868
+timeCreated: 1501078275
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 96914
+  packageName: 'Combat Character Pack: Enemies'
+  packageVersion: 1.0
+  assetPath: Assets/CombatCharacterPack/Enemies_1/DemoFiles/Raw Mocap Data/Materials/DefaultAvatar-eyes.mat
+  uploadId: 193202

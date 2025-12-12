@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 3cac552e12d7f2f48a61c75f86b360d7
+timeCreated: 1501573016
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 96914
+  packageName: 'Combat Character Pack: Enemies'
+  packageVersion: 1.0
+  assetPath: Assets/CombatCharacterPack/Enemies_1/Prefabs/Unlit/Enemy_Team1_Variation4.prefab
+  uploadId: 193202

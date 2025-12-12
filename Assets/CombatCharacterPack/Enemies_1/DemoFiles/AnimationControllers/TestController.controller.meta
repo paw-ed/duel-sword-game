@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 3add3c09cac86cd4ba470998309f4fa2
+timeCreated: 1501077590
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 96914
+  packageName: 'Combat Character Pack: Enemies'
+  packageVersion: 1.0
+  assetPath: Assets/CombatCharacterPack/Enemies_1/DemoFiles/AnimationControllers/TestController.controller
+  uploadId: 193202

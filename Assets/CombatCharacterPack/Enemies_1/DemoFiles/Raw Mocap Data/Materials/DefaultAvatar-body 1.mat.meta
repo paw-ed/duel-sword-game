@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: aec6506cf28ef6c47a57ce40fa5bba2e
+timeCreated: 1501218775
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 96914
+  packageName: 'Combat Character Pack: Enemies'
+  packageVersion: 1.0
+  assetPath: Assets/CombatCharacterPack/Enemies_1/DemoFiles/Raw Mocap Data/Materials/DefaultAvatar-body
+    1.mat
+  uploadId: 193202

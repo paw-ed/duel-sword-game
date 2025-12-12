@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: c8533fb951dd0584394be59cade90f86
+timeCreated: 1501578494
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 25800000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 96914
+  packageName: 'Combat Character Pack: Enemies'
+  packageVersion: 1.0
+  assetPath: Assets/CombatCharacterPack/Enemies_1/DemoFiles/_Scenes/DemoUnlit/LightingData.asset
+  uploadId: 193202

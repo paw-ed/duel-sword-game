@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 188da35da2c2f5f4289d0752388668e8
+timeCreated: 1501577037
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 96914
+  packageName: 'Combat Character Pack: Enemies'
+  packageVersion: 1.0
+  assetPath: Assets/CombatCharacterPack/Enemies_1/Prefabs/PBR/Enemy_Team1_Variation5.prefab
+  uploadId: 193202

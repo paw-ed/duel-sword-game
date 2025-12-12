@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 8feb9b3ce7442fe4696295b44d9fe00d
+timeCreated: 1501157100
+licenseType: Store
+DefaultImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 96914
+  packageName: 'Combat Character Pack: Enemies'
+  packageVersion: 1.0
+  assetPath: Assets/CombatCharacterPack/Enemies_1/DemoFiles/_Scenes/DemoUnlit.unity
+  uploadId: 193202

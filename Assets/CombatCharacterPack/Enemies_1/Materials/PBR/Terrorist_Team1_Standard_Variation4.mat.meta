@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 961febe9e0c1c70478cee4e5df5575a3
+timeCreated: 1501076170
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 96914
+  packageName: 'Combat Character Pack: Enemies'
+  packageVersion: 1.0
+  assetPath: Assets/CombatCharacterPack/Enemies_1/Materials/PBR/Terrorist_Team1_Standard_Variation4.mat
+  uploadId: 193202
